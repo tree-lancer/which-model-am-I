@@ -1,6 +1,6 @@
 # Which Model Am I?
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-2d6a4f.svg)](LICENSE) [![Skills: compile-questionnaire](https://img.shields.io/badge/Skills-compile--questionnaire-6f42c1.svg)](skills/compile-questionnaire/SKILL.md) [![Questionnaire: v1.3.0](https://img.shields.io/badge/Questionnaire-v1.3.0-0969da.svg)](data/questionnaires/1.3.0/questionnaire.json) [![简体中文](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-d73a49.svg)](README-zh.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2d6a4f.svg)](LICENSE) [![Skills: compile-questionnaire](https://img.shields.io/badge/Skills-compile--questionnaire-6f42c1.svg)](skills/compile-questionnaire/SKILL.md) [![Questionnaire: v1.4.0](https://img.shields.io/badge/Questionnaire-v1.4.0-0969da.svg)](data/questionnaires/1.4.0/questionnaire.json) [![简体中文](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-d73a49.svg)](README-zh.md)
 
 Whether you use a relay service, an API key found on GitHub, a reverse proxy, or even an official API key, you can run into degraded responses or routing to an older model. Don't wait until it ruins your work to find out.
 

@@ -84,6 +84,7 @@ Alibaba,qwen3.8-flash,<2026-08-27,release_date_upper_bound,,https://help.aliyun.
 Alibaba,qwen3.8-max,<2026-08-03,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,,Alibaba Model Studio release-log date; cutoff itself is undisclosed.
 Alibaba,qwen3.8-max-0902,<2026-09-03,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,,Alibaba Model Studio release-log date; cutoff itself is undisclosed.
 Alibaba,qwen3.8-omni-flash,<2026-09-18,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,,Official model announcement gives only an upper bound; knowledge cutoff undisclosed.
+Alibaba,qwen4-max,<2026-11-17,release_date_upper_bound,,https://help.aliyun.com/en/model-studio/newly-released-models,,"Alibaba Model Studio release Nov 16, 2026; knowledge cutoff undisclosed."
 Anthropic,claude-3-5-haiku-20241022,>2024-06-30&<2024-08-01,official_knowledge_cutoff_month,,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models,https://www.anthropic.com/transparency,
 Anthropic,claude-3-5-sonnet-20240620,>2024-03-31&<2024-05-01,official_knowledge_cutoff_month,,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models,https://www.anthropic.com/transparency,
 Anthropic,claude-3-5-sonnet-20241022,>2024-07-31&<2024-09-01,official_knowledge_cutoff_month,,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models,https://www.anthropic.com/transparency,
@@ -93,8 +94,10 @@ Anthropic,claude-3-opus-20240229,>2023-07-31&<2023-09-01,official_knowledge_cuto
 Anthropic,claude-3-sonnet-20240229,>2023-07-31&<2023-09-01,official_knowledge_cutoff_month,,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models,https://www.anthropic.com/transparency,
 Anthropic,claude-fable-5,>2025-12-31&<2026-02-01,official_reliable_knowledge_cutoff,>2025-12-31&<2026-02-01,https://platform.claude.com/docs/en/models/fable-5/overview,https://www.anthropic.com/transparency,
 Anthropic,claude-fable-5-1,>2026-05-31&<2026-07-01,official_reliable_knowledge_cutoff,>2026-05-31&<2026-07-01,https://platform.claude.com/docs/en/models/fable-5-1/overview,https://www.anthropic.com/transparency,
+Anthropic,claude-fable-5-2,>2026-05-31&<2026-07-01,official_reliable_knowledge_cutoff,>2026-05-31&<2026-07-01,https://platform.claude.com/docs/en/models/overview,https://www.anthropic.com/claude-fable-and-mythos-5-2,Reliable knowledge cutoff Jun 2026; official month granularity.
 Anthropic,claude-haiku-4-5-20251001,>2025-01-31&<2025-03-01,official_reliable_knowledge_cutoff,>2025-06-30&<2025-08-01,https://platform.claude.com/docs/en/models/haiku-4-5/overview,https://www.anthropic.com/transparency,
 Anthropic,claude-haiku-5-5,>2026-05-31&<2026-07-01,official_reliable_knowledge_cutoff,>2026-05-31&<2026-07-01,https://platform.claude.com/docs/en/models/haiku-5-5/overview,https://www.anthropic.com/transparency,
+Anthropic,claude-mythos-5-2,>2026-05-31&<2026-07-01,official_reliable_knowledge_cutoff,>2026-05-31&<2026-07-01,https://www.anthropic.com/claude-fable-and-mythos-5-2,https://platform.claude.com/docs/en/models/overview,Same underlying model as Fable 5.2; official reliable cutoff June 2026.
 Anthropic,claude-opus-4-1-20250805,>2024-12-31&<2025-02-01,official_knowledge_cutoff_month,,https://www.anthropic.com/transparency,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models,
 Anthropic,claude-opus-4-20250514,>2024-12-31&<2025-02-01,official_knowledge_cutoff_month,,https://www.anthropic.com/transparency,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models,
 Anthropic,claude-opus-4-5-20251101,>2025-04-30&<2025-06-01,official_reliable_knowledge_cutoff,>2025-07-31&<2025-09-01,https://platform.claude.com/docs/en/models/opus-4-5/overview,https://www.anthropic.com/transparency,
@@ -126,6 +129,7 @@ DeepSeek,deepseek-v4-flash-0731,<2026-08-02,release_date_upper_bound,,https://he
 DeepSeek,deepseek-v4-pro,<2026-04-25,release_date_upper_bound,,https://www.deepseek.com/en/news/v4-preview/,https://help.aliyun.com/zh/model-studio/newly-released-models,Official launch date gives only an upper bound on undisclosed cutoff.
 DeepSeek,deepseek-v4-pro-0813,<2026-08-15,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,,Alibaba Model Studio release-log date; cutoff itself is undisclosed.
 DeepSeek,deepseek-v4.1-flash,<2026-09-11,release_date_upper_bound,,https://www.deepseek.com/en/news/deepseek-v4-1-flash/,https://help.aliyun.com/zh/model-studio/newly-released-models,Official launch date gives only an upper bound on undisclosed cutoff.
+DeepSeek,deepseek-v4.1-flash-1017,<2026-10-18,release_date_upper_bound,,https://api-docs.deepseek.com/updates/,https://help.aliyun.com/en/model-studio/newly-released-models,"DeepSeek update Oct 17, 2026; knowledge cutoff undisclosed."
 Google,gemini-1.5-flash,<2024-05-15,release_date_upper_bound,,https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/,,No official knowledge cutoff found for this version; launch date is an upper bound.
 Google,gemini-1.5-pro,<2024-02-16,release_date_upper_bound,,https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/,,No official knowledge cutoff found for this version; launch date is an upper bound.
 Google,gemini-2.0-flash,>2024-07-31&<2024-09-01,official_knowledge_cutoff_month,,https://ai.google.dev/gemini-api/docs/models/gemini-2.0-flash,,
@@ -142,12 +146,17 @@ Google,gemini-3.1-pro-preview,>2024-12-31&<2025-02-01,official_knowledge_cutoff_
 Google,gemini-3.5-flash,>2024-12-31&<2025-02-01,official_knowledge_cutoff_month,,https://ai.google.dev/gemini-api/docs/gemini-3,,
 Google,gemini-3.5-flash-lite,>2024-12-31&<2025-02-01,official_knowledge_cutoff_month,,https://ai.google.dev/gemini-api/docs/gemini-3,,
 Google,gemini-3.6-flash,>2024-12-31&<2025-02-01,official_knowledge_cutoff_month,,https://ai.google.dev/gemini-api/docs/gemini-3,,
+Google,gemini-4-argon,<2026-10-14,release_date_upper_bound,,https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/,https://aistudio.google.com/docs/models/gemini-4-argon,"Developer availability on Oct 13, 2026; knowledge cutoff undisclosed."
+Google,gemini-4-carbon,<2026-11-11,release_date_upper_bound,,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/,https://aistudio.google.com/docs/models/gemini-4-carbon,"Released Nov 10, 2026; knowledge cutoff undisclosed."
+Google,gemini-4-hydrogen,<2026-11-13,release_date_upper_bound,,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/,https://aistudio.google.com/docs/models/gemini-4-hydrogen,"Announced Nov 12, 2026; knowledge cutoff undisclosed."
+Google,gemini-4-neon,<2026-11-24,release_date_upper_bound,,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/,https://aistudio.google.com/docs/models/gemini-4-neon,"Released Nov 23, 2026; knowledge cutoff undisclosed."
 MiniMax,minimax-m2,<2025-10-28,release_date_upper_bound,,https://www.minimax.io/news/minimax-m2,,Official model announcement gives only an upper bound; knowledge cutoff undisclosed.
 MiniMax,minimax-m2.1,<2025-12-24,release_date_upper_bound,,https://www.minimax.io/news/minimax-m21,,Official model announcement gives only an upper bound; knowledge cutoff undisclosed.
 MiniMax,minimax-m2.5,<2026-02-13,release_date_upper_bound,,https://www.minimax.io/news/minimax-m25,,Official model announcement gives only an upper bound; knowledge cutoff undisclosed.
 MiniMax,minimax-m2.7,<2026-03-19,release_date_upper_bound,,https://www.minimax.io/news/minimax-m27-en,,Official model announcement gives only an upper bound; knowledge cutoff undisclosed.
 MiniMax,minimax-m3,<2026-06-02,release_date_upper_bound,,https://www.minimax.io/blog/minimax-m3,,Official model announcement gives only an upper bound; knowledge cutoff undisclosed.
 MiniMax,minimax-m3.1-flash,<2026-10-20,release_date_upper_bound,,https://www.minimax.io/blog/minimax-m31f,https://ir.minimax.io/news-events/new-releases,Official 2026-10-19 release gives only an upper bound; knowledge cutoff undisclosed.
+MiniMax,minimax-m4,<2026-12-05,release_date_upper_bound,,https://www.minimax.io/blog/m4,https://ir.minimax.io/news-events/new-releases,"MiniMax announcement on Dec 4, 2026; knowledge cutoff undisclosed."
 Moonshot,kimi-k2-base,<2025-07-17,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,https://github.com/MoonshotAI/Kimi-K2,"Alibaba lists Kimi K2 by July 16, 2025; actual knowledge cutoff is undisclosed."
 Moonshot,kimi-k2-instruct,<2025-07-17,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,https://github.com/MoonshotAI/Kimi-K2,"Alibaba lists Kimi K2 by July 16, 2025; actual knowledge cutoff is undisclosed."
 Moonshot,kimi-k2-thinking,<2025-11-11,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,,Alibaba Model Studio release-log date; cutoff itself is undisclosed.
@@ -155,6 +164,8 @@ Moonshot,kimi-k2.5,<2026-01-28,release_date_upper_bound,,https://github.com/Moon
 Moonshot,kimi-k2.6,<2026-04-22,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,,Alibaba Model Studio release-log date; cutoff itself is undisclosed.
 Moonshot,kimi-k2.7-code,<2026-06-16,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,,Alibaba Model Studio release-log date; cutoff itself is undisclosed.
 Moonshot,kimi-k3,<2026-08-20,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,,Alibaba Model Studio release-log date; cutoff itself is undisclosed.
+Moonshot,kimi-k3.1-pro,<2026-10-24,release_date_upper_bound,,https://www.kimi.com/en/blog/kimi-k3-1-pro,https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart,"Kimi release Oct 23, 2026; knowledge cutoff undisclosed."
+Moonshot,kimi-k3.1-pro-highspeed,<2026-10-24,release_date_upper_bound,,https://www.kimi.com/en/blog/kimi-k3-1-pro,https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart,"Kimi release Oct 23, 2026; knowledge cutoff undisclosed."
 OpenAI,chatgpt-4o-latest,=2023-10-01,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/chatgpt-4o-latest,,
 OpenAI,gpt-4.1,=2024-06-01,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-4.1,,
 OpenAI,gpt-4.1-mini,=2024-06-01,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-4.1-mini,,
@@ -202,6 +213,9 @@ OpenAI,gpt-6-astra,=2026-04-30,official_knowledge_cutoff,,https://developers.ope
 OpenAI,gpt-6-luna,=2026-05-18,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-6-luna,,
 OpenAI,gpt-6-sol,=2026-04-20,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-6-sol,,
 OpenAI,gpt-6.1-sol,=2026-04-30,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-6.1-sol,,
+OpenAI,gpt-6.1-terra,=2026-06-01,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-6.1-terra,https://help.openai.com/en/articles/9624314-model-release-notes,
+OpenAI,gpt-6.2-astra,=2026-05-18,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-6.2-astra,https://openai.com/index/introducing-gpt-6-2-astra-sol/,
+OpenAI,gpt-6.2-sol,=2026-06-01,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-6.2-sol,https://openai.com/index/introducing-gpt-6-2-astra-sol/,
 OpenAI,gpt-audio,=2023-10-01,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-audio,,
 OpenAI,gpt-audio-1.5,=2024-09-30,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-audio-1.5,,
 OpenAI,gpt-audio-mini,=2023-10-01,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/gpt-audio-mini,,
@@ -221,6 +235,7 @@ OpenAI,o3-pro,=2024-06-01,official_knowledge_cutoff,,https://developers.openai.c
 OpenAI,o4-mini,=2024-06-01,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/o4-mini,,
 OpenAI,o4-mini-deep-research,=2024-06-01,official_knowledge_cutoff,,https://developers.openai.com/api/docs/models/o4-mini-deep-research,,
 TypeSafe,jev-1.0,<2026-09-16,release_date_upper_bound,,https://typesafe.ai/blog/introducing-system-one-models-and-jev,https://typesafe.ai/,"TypeSafe launched Jev September 15, 2026; structured decision model, knowledge cutoff undisclosed."
+TypeSafe,jev-1.14.0,<2026-10-15,release_date_upper_bound,,https://typesafe.ai/blog/jev-1-14,,"TypeSafe release Oct 14, 2026; structured decision model, knowledge cutoff undisclosed."
 Xiaomi,mimo-7b-rl,<2025-05-13,release_date_upper_bound,,https://arxiv.org/abs/2505.07608,https://github.com/XiaomiMiMo/MiMo,"Xiaomi technical report was submitted May 12, 2025; knowledge cutoff undisclosed."
 Xiaomi,mimo-7b-rl-0530,<2025-05-31,release_date_upper_bound,,https://github.com/XiaomiMiMo/MiMo,https://huggingface.co/XiaomiMiMo/MiMo-7B-RL-0530,"Xiaomi GitHub update dated May 30, 2025; knowledge cutoff undisclosed."
 Xiaomi,mimo-v2-flash,<2025-12-17,release_date_upper_bound,,https://mimo.mi.com/docs/en-US/updates/model,,"Xiaomi model release log dated December 16, 2025; knowledge cutoff undisclosed."
@@ -241,3 +256,4 @@ Zhipu,glm-5.2,<2026-06-17,release_date_upper_bound,,https://help.aliyun.com/zh/m
 Zhipu,glm-5.2-fast-preview,<2026-07-10,release_date_upper_bound,,https://help.aliyun.com/zh/model-studio/newly-released-models,,Alibaba Model Studio release-log date; cutoff itself is undisclosed.
 Zhipu,glm-5.3,<2026-08-15,release_date_upper_bound,,https://z.ai/blog/glm-5.3,https://help.aliyun.com/zh/model-studio/newly-released-models,Official launch date gives only an upper bound on undisclosed cutoff.
 Zhipu,glm-5.3-flash,<2026-08-27,release_date_upper_bound,,https://z.ai/blog/glm-5.3-flash,https://help.aliyun.com/en/model-studio/newly-released-models,Official model announcement gives only an upper bound; knowledge cutoff undisclosed.
+Zhipu,glm-5.4,<2026-11-24,release_date_upper_bound,,https://z.ai/blog/glm-5.4,https://zcode.z.ai/en/changelog,"Z.ai announcement Nov 23, 2026; knowledge cutoff undisclosed."

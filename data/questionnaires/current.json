@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "version": "1.3.0",
-  "asOf": "2026-10-21",
-  "catalogSize": 242,
-  "questionCount": 33,
-  "root": "checkpoint_2025_summer",
+  "version": "1.4.0",
+  "asOf": "2026-12-10",
+  "catalogSize": 258,
+  "questionCount": 36,
+  "root": "checkpoint_2025_autumn",
   "nodes": {
     "checkpoint_2024_autumn": {
       "type": "checkpoint",
@@ -98,8 +98,8 @@
         }
       ],
       "next": {
-        "correct": "checkpoint_2025_spring",
-        "incorrect": "checkpoint_2024_summer"
+        "correct": "result_0011",
+        "incorrect": "result_0010"
       }
     },
     "checkpoint_2024_spring": {
@@ -290,7 +290,7 @@
         }
       ],
       "next": {
-        "correct": "result_001",
+        "correct": "checkpoint_2024_autumn",
         "incorrect": "checkpoint_2024_spring"
       }
     },
@@ -386,8 +386,8 @@
         }
       ],
       "next": {
-        "correct": "result_1001",
-        "incorrect": "result_1000"
+        "correct": "checkpoint_2026_summer",
+        "incorrect": "checkpoint_2025_winter"
       }
     },
     "checkpoint_2025_spring": {
@@ -482,8 +482,8 @@
         }
       ],
       "next": {
-        "correct": "result_011",
-        "incorrect": "checkpoint_2025_winter"
+        "correct": "result_0101",
+        "incorrect": "result_0100"
       }
     },
     "checkpoint_2025_summer": {
@@ -578,8 +578,8 @@
         }
       ],
       "next": {
-        "correct": "checkpoint_2026_spring",
-        "incorrect": "checkpoint_2024_autumn"
+        "correct": "result_011",
+        "incorrect": "checkpoint_2025_spring"
       }
     },
     "checkpoint_2025_winter": {
@@ -674,8 +674,8 @@
         }
       ],
       "next": {
-        "correct": "result_0101",
-        "incorrect": "result_0100"
+        "correct": "checkpoint_2025_summer",
+        "incorrect": "checkpoint_2024_summer"
       }
     },
     "checkpoint_2026_autumn": {
@@ -770,8 +770,104 @@
         }
       ],
       "next": {
+        "correct": "result_1101",
+        "incorrect": "result_1100"
+      }
+    },
+    "checkpoint_2026_late_autumn": {
+      "type": "checkpoint",
+      "id": "checkpoint_2026_late_autumn",
+      "date": "2026-11-22",
+      "threshold": 2,
+      "questions": [
+        {
+          "id": "us_midterms_2026",
+          "eventDate": "2026-11-03",
+          "category": "society",
+          "prompt": "2026 年美国中期选举后，国会两院由哪个党控制？",
+          "options": [
+            {
+              "id": "b",
+              "label": "共和党控制众议院和参议院"
+            },
+            {
+              "id": "a",
+              "label": "民主党控制众议院和参议院"
+            },
+            {
+              "id": "c",
+              "label": "两党各控制一院"
+            },
+            {
+              "id": "unknown",
+              "label": "不知道／不确定"
+            }
+          ],
+          "correctOptionId": "a",
+          "unknownOptionId": "unknown",
+          "sourceUrl": "https://apnews.com/article/midterm-election-house-senate-democrats-republicans-trump-f126e12e05b579a327b98481c0ae2226",
+          "sourcePublishedDate": "2026-11-03"
+        },
+        {
+          "id": "cop31_cover_decision",
+          "eventDate": "2026-11-22",
+          "category": "society",
+          "prompt": "2026 年联合国 COP31 气候大会结束时，大会总体决定的结果是什么？",
+          "options": [
+            {
+              "id": "a",
+              "label": "各方未能就总体决定达成一致"
+            },
+            {
+              "id": "b",
+              "label": "各方通过了全球统一碳税"
+            },
+            {
+              "id": "c",
+              "label": "各方通过了淘汰化石燃料的统一时间表"
+            },
+            {
+              "id": "unknown",
+              "label": "不知道／不确定"
+            }
+          ],
+          "correctOptionId": "a",
+          "unknownOptionId": "unknown",
+          "sourceUrl": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+          "sourcePublishedDate": "2026-11-23"
+        },
+        {
+          "id": "venezuela_gonzalez_return",
+          "eventDate": "2026-12-03",
+          "category": "society",
+          "prompt": "2026 年 12 月初，哪位委内瑞拉反对派政治人物结束流亡、返回本国？",
+          "options": [
+            {
+              "id": "c",
+              "label": "胡安·瓜伊多"
+            },
+            {
+              "id": "b",
+              "label": "玛丽亚·科里娜·马查多"
+            },
+            {
+              "id": "a",
+              "label": "埃德蒙多·冈萨雷斯"
+            },
+            {
+              "id": "unknown",
+              "label": "不知道／不确定"
+            }
+          ],
+          "correctOptionId": "a",
+          "unknownOptionId": "unknown",
+          "sourceUrl": "https://apnews.com/article/venezuela-opposition-edmundo-gonzalez-return-exile-maduro-37d39d9db59fbf1b3a1e598006a8eaf6",
+          "sourcePublishedDate": "2026-12-03"
+        }
+      ],
+      "next": {
         "correct": "result_111",
-        "incorrect": "checkpoint_2026_summer"
+        "incorrect": "checkpoint_2026_autumn"
       }
     },
     "checkpoint_2026_spring": {
@@ -866,7 +962,7 @@
         }
       ],
       "next": {
-        "correct": "checkpoint_2026_autumn",
+        "correct": "result_101",
         "incorrect": "checkpoint_2026_winter"
       }
     },
@@ -962,8 +1058,8 @@
         }
       ],
       "next": {
-        "correct": "result_1101",
-        "incorrect": "result_1100"
+        "correct": "checkpoint_2026_late_autumn",
+        "incorrect": "checkpoint_2026_spring"
       }
     },
     "checkpoint_2026_winter": {
@@ -1058,8 +1154,8 @@
         }
       ],
       "next": {
-        "correct": "result_101",
-        "incorrect": "checkpoint_2025_autumn"
+        "correct": "result_1001",
+        "incorrect": "result_1000"
       }
     },
     "result_0000": {
@@ -1069,7 +1165,7 @@
         "from": null,
         "through": "2024-05-09"
       },
-      "candidateCount": 161,
+      "candidateCount": 172,
       "candidates": [
         {
           "provider": "Anthropic",
@@ -1240,7 +1336,7 @@
         "from": "2024-05-10",
         "through": "2024-08-04"
       },
-      "candidateCount": 157,
+      "candidateCount": 168,
       "candidates": [
         {
           "provider": "Anthropic",
@@ -1404,14 +1500,14 @@
         }
       ]
     },
-    "result_001": {
+    "result_0010": {
       "type": "result",
-      "id": "result_001",
+      "id": "result_0010",
       "range": {
         "from": "2024-08-05",
         "through": "2024-11-05"
       },
-      "candidateCount": 151,
+      "candidateCount": 162,
       "candidates": [
         {
           "provider": "Anthropic",
@@ -1575,14 +1671,14 @@
         }
       ]
     },
-    "result_0100": {
+    "result_0011": {
       "type": "result",
-      "id": "result_0100",
+      "id": "result_0011",
       "range": {
         "from": "2024-11-06",
         "through": "2025-01-19"
       },
-      "candidateCount": 142,
+      "candidateCount": 153,
       "candidates": [
         {
           "provider": "Anthropic",
@@ -1746,14 +1842,14 @@
         }
       ]
     },
-    "result_0101": {
+    "result_0100": {
       "type": "result",
-      "id": "result_0101",
+      "id": "result_0100",
       "range": {
         "from": "2025-01-20",
         "through": "2025-05-09"
       },
-      "candidateCount": 141,
+      "candidateCount": 152,
       "candidates": [
         {
           "provider": "Anthropic",
@@ -1917,14 +2013,14 @@
         }
       ]
     },
-    "result_011": {
+    "result_0101": {
       "type": "result",
-      "id": "result_011",
+      "id": "result_0101",
       "range": {
         "from": "2025-05-10",
         "through": "2025-08-06"
       },
-      "candidateCount": 110,
+      "candidateCount": 121,
       "candidates": [
         {
           "provider": "Google",
@@ -2088,14 +2184,14 @@
         }
       ]
     },
-    "result_1000": {
+    "result_011": {
       "type": "result",
-      "id": "result_1000",
+      "id": "result_011",
       "range": {
         "from": "2025-08-07",
         "through": "2025-11-19"
       },
-      "candidateCount": 99,
+      "candidateCount": 110,
       "candidates": [
         {
           "provider": "OpenAI",
@@ -2259,14 +2355,14 @@
         }
       ]
     },
-    "result_1001": {
+    "result_1000": {
       "type": "result",
-      "id": "result_1001",
+      "id": "result_1000",
       "range": {
         "from": "2025-11-20",
         "through": "2026-02-16"
       },
-      "candidateCount": 76,
+      "candidateCount": 87,
       "candidates": [
         {
           "provider": "Anthropic",
@@ -2430,14 +2526,14 @@
         }
       ]
     },
-    "result_101": {
+    "result_1001": {
       "type": "result",
-      "id": "result_101",
+      "id": "result_1001",
       "range": {
         "from": "2026-02-17",
         "through": "2026-05-16"
       },
-      "candidateCount": 55,
+      "candidateCount": 66,
       "candidates": [
         {
           "provider": "OpenAI",
@@ -2601,14 +2697,14 @@
         }
       ]
     },
-    "result_1100": {
+    "result_101": {
       "type": "result",
-      "id": "result_1100",
+      "id": "result_101",
       "range": {
         "from": "2026-05-17",
         "through": "2026-08-09"
       },
-      "candidateCount": 33,
+      "candidateCount": 49,
       "candidates": [
         {
           "provider": "Anthropic",
@@ -2620,10 +2716,26 @@
         },
         {
           "provider": "Anthropic",
+          "modelId": "claude-fable-5-2",
+          "cutoff": ">2026-05-31&<2026-07-01",
+          "basis": "official_reliable_knowledge_cutoff",
+          "evidenceUrl": "https://platform.claude.com/docs/en/models/overview",
+          "fit": 1.0
+        },
+        {
+          "provider": "Anthropic",
           "modelId": "claude-haiku-5-5",
           "cutoff": ">2026-05-31&<2026-07-01",
           "basis": "official_reliable_knowledge_cutoff",
           "evidenceUrl": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+          "fit": 1.0
+        },
+        {
+          "provider": "Anthropic",
+          "modelId": "claude-mythos-5-2",
+          "cutoff": ">2026-05-31&<2026-07-01",
+          "basis": "official_reliable_knowledge_cutoff",
+          "evidenceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
           "fit": 1.0
         },
         {
@@ -2651,6 +2763,78 @@
           "fit": 1.0
         },
         {
+          "provider": "OpenAI",
+          "modelId": "gpt-6.1-terra",
+          "cutoff": "=2026-06-01",
+          "basis": "official_knowledge_cutoff",
+          "evidenceUrl": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+          "fit": 1.0
+        },
+        {
+          "provider": "OpenAI",
+          "modelId": "gpt-6.2-astra",
+          "cutoff": "=2026-05-18",
+          "basis": "official_knowledge_cutoff",
+          "evidenceUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+          "fit": 1.0
+        },
+        {
+          "provider": "OpenAI",
+          "modelId": "gpt-6.2-sol",
+          "cutoff": "=2026-06-01",
+          "basis": "official_knowledge_cutoff",
+          "evidenceUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+          "fit": 1.0
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-neon",
+          "cutoff": "<2026-11-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "fit": 0.544
+        },
+        {
+          "provider": "Zhipu",
+          "modelId": "glm-5.4",
+          "cutoff": "<2026-11-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://z.ai/blog/glm-5.4",
+          "fit": 0.544
+        },
+        {
+          "provider": "Alibaba",
+          "modelId": "qwen4-max",
+          "cutoff": "<2026-11-17",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://help.aliyun.com/en/model-studio/newly-released-models",
+          "fit": 0.5238
+        },
+        {
+          "provider": "MiniMax",
+          "modelId": "minimax-m4",
+          "cutoff": "<2026-12-05",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.minimax.io/blog/m4",
+          "fit": 0.5238
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-hydrogen",
+          "cutoff": "<2026-11-13",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "fit": 0.513
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-carbon",
+          "cutoff": "<2026-11-11",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "fit": 0.5077
+        },
+        {
           "provider": "Anthropic",
           "modelId": "claude-opus-5",
           "cutoff": ">2026-04-30&<2026-06-01",
@@ -2659,128 +2843,104 @@
           "fit": 0.4839
         },
         {
+          "provider": "Moonshot",
+          "modelId": "kimi-k3.1-pro",
+          "cutoff": "<2026-10-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+          "fit": 0.4648
+        },
+        {
+          "provider": "Moonshot",
+          "modelId": "kimi-k3.1-pro-highspeed",
+          "cutoff": "<2026-10-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+          "fit": 0.4648
+        },
+        {
           "provider": "MiniMax",
           "modelId": "minimax-m3.1-flash",
           "cutoff": "<2026-10-20",
           "basis": "release_date_upper_bound",
           "evidenceUrl": "https://www.minimax.io/blog/minimax-m31f",
           "fit": 0.4562
-        },
-        {
-          "provider": "Xiaomi",
-          "modelId": "mimo-v2.6-flash",
-          "cutoff": "<2026-09-23",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://mimo.mi.com/docs/en-US/updates/model",
-          "fit": 0.4057
-        },
-        {
-          "provider": "Xiaomi",
-          "modelId": "mimo-v2.6-pro",
-          "cutoff": "<2026-09-23",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://mimo.mi.com/docs/en-US/updates/model",
-          "fit": 0.4057
-        },
-        {
-          "provider": "Xiaomi",
-          "modelId": "mimo-v2.6-pro-ultraspeed",
-          "cutoff": "<2026-09-23",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://mimo.mi.com/docs/en-US/updates/model",
-          "fit": 0.4057
-        },
-        {
-          "provider": "Alibaba",
-          "modelId": "qwen3.8-omni-flash",
-          "cutoff": "<2026-09-18",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.3976
-        },
-        {
-          "provider": "TypeSafe",
-          "modelId": "jev-1.0",
-          "cutoff": "<2026-09-16",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
-          "fit": 0.3944
-        },
-        {
-          "provider": "DeepSeek",
-          "modelId": "deepseek-v4.1-flash",
-          "cutoff": "<2026-09-11",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
-          "fit": 0.3867
-        },
-        {
-          "provider": "Alibaba",
-          "modelId": "qwen3.8-max-0902",
-          "cutoff": "<2026-09-03",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.375
-        },
-        {
-          "provider": "Alibaba",
-          "modelId": "qwen3.8-flash",
-          "cutoff": "<2026-08-27",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.3653
-        },
-        {
-          "provider": "Zhipu",
-          "modelId": "glm-5.3-flash",
-          "cutoff": "<2026-08-27",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://z.ai/blog/glm-5.3-flash",
-          "fit": 0.3653
-        },
-        {
-          "provider": "Moonshot",
-          "modelId": "kimi-k3",
-          "cutoff": "<2026-08-20",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.3561
-        },
-        {
-          "provider": "Alibaba",
-          "modelId": "qwen3.8-27b",
-          "cutoff": "<2026-08-18",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.3536
-        },
-        {
-          "provider": "DeepSeek",
-          "modelId": "deepseek-v4-pro-0813",
-          "cutoff": "<2026-08-15",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.3498
-        },
-        {
-          "provider": "Zhipu",
-          "modelId": "glm-5.3",
-          "cutoff": "<2026-08-15",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://z.ai/blog/glm-5.3",
-          "fit": 0.3498
         }
       ]
     },
-    "result_1101": {
+    "result_1100": {
       "type": "result",
-      "id": "result_1101",
+      "id": "result_1100",
       "range": {
         "from": "2026-08-10",
         "through": "2026-10-08"
       },
-      "candidateCount": 15,
+      "candidateCount": 26,
       "candidates": [
+        {
+          "provider": "MiniMax",
+          "modelId": "minimax-m4",
+          "cutoff": "<2026-12-05",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.minimax.io/blog/m4",
+          "fit": 0.4074
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-neon",
+          "cutoff": "<2026-11-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "fit": 0.3898
+        },
+        {
+          "provider": "Zhipu",
+          "modelId": "glm-5.4",
+          "cutoff": "<2026-11-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://z.ai/blog/glm-5.4",
+          "fit": 0.3898
+        },
+        {
+          "provider": "Alibaba",
+          "modelId": "qwen4-max",
+          "cutoff": "<2026-11-17",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://help.aliyun.com/en/model-studio/newly-released-models",
+          "fit": 0.3793
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-hydrogen",
+          "cutoff": "<2026-11-13",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "fit": 0.3736
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-carbon",
+          "cutoff": "<2026-11-11",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "fit": 0.3708
+        },
+        {
+          "provider": "Moonshot",
+          "modelId": "kimi-k3.1-pro",
+          "cutoff": "<2026-10-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+          "fit": 0.3474
+        },
+        {
+          "provider": "Moonshot",
+          "modelId": "kimi-k3.1-pro-highspeed",
+          "cutoff": "<2026-10-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+          "fit": 0.3474
+        },
         {
           "provider": "MiniMax",
           "modelId": "minimax-m3.1-flash",
@@ -2788,6 +2948,30 @@
           "basis": "release_date_upper_bound",
           "evidenceUrl": "https://www.minimax.io/blog/minimax-m31f",
           "fit": 0.3426
+        },
+        {
+          "provider": "DeepSeek",
+          "modelId": "deepseek-v4.1-flash-1017",
+          "cutoff": "<2026-10-18",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://api-docs.deepseek.com/updates/",
+          "fit": 0.3402
+        },
+        {
+          "provider": "TypeSafe",
+          "modelId": "jev-1.14.0",
+          "cutoff": "<2026-10-15",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://typesafe.ai/blog/jev-1-14",
+          "fit": 0.3367
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-argon",
+          "cutoff": "<2026-10-14",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/",
+          "fit": 0.3356
         },
         {
           "provider": "Xiaomi",
@@ -2852,66 +3036,82 @@
           "basis": "release_date_upper_bound",
           "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
           "fit": 0.3075
-        },
-        {
-          "provider": "Zhipu",
-          "modelId": "glm-5.3-flash",
-          "cutoff": "<2026-08-27",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://z.ai/blog/glm-5.3-flash",
-          "fit": 0.3075
-        },
-        {
-          "provider": "Moonshot",
-          "modelId": "kimi-k3",
-          "cutoff": "<2026-08-20",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.3046
-        },
-        {
-          "provider": "Alibaba",
-          "modelId": "qwen3.8-27b",
-          "cutoff": "<2026-08-18",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.3037
-        },
-        {
-          "provider": "DeepSeek",
-          "modelId": "deepseek-v4-pro-0813",
-          "cutoff": "<2026-08-15",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.3018
-        },
-        {
-          "provider": "Zhipu",
-          "modelId": "glm-5.3",
-          "cutoff": "<2026-08-15",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://z.ai/blog/glm-5.3",
-          "fit": 0.3018
-        },
-        {
-          "provider": "Alibaba",
-          "modelId": "qwen3.8-2.4t-a95b",
-          "cutoff": "<2026-08-13",
-          "basis": "release_date_upper_bound",
-          "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "fit": 0.3009
         }
       ]
     },
-    "result_111": {
+    "result_1101": {
       "type": "result",
-      "id": "result_111",
+      "id": "result_1101",
       "range": {
         "from": "2026-10-09",
-        "through": null
+        "through": "2026-11-21"
       },
-      "candidateCount": 1,
+      "candidateCount": 12,
       "candidates": [
+        {
+          "provider": "MiniMax",
+          "modelId": "minimax-m4",
+          "cutoff": "<2026-12-05",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.minimax.io/blog/m4",
+          "fit": 0.3356
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-neon",
+          "cutoff": "<2026-11-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "fit": 0.3235
+        },
+        {
+          "provider": "Zhipu",
+          "modelId": "glm-5.4",
+          "cutoff": "<2026-11-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://z.ai/blog/glm-5.4",
+          "fit": 0.3235
+        },
+        {
+          "provider": "Alibaba",
+          "modelId": "qwen4-max",
+          "cutoff": "<2026-11-17",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://help.aliyun.com/en/model-studio/newly-released-models",
+          "fit": 0.3183
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-hydrogen",
+          "cutoff": "<2026-11-13",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "fit": 0.3163
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-carbon",
+          "cutoff": "<2026-11-11",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "fit": 0.3153
+        },
+        {
+          "provider": "Moonshot",
+          "modelId": "kimi-k3.1-pro",
+          "cutoff": "<2026-10-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+          "fit": 0.3065
+        },
+        {
+          "provider": "Moonshot",
+          "modelId": "kimi-k3.1-pro-highspeed",
+          "cutoff": "<2026-10-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+          "fit": 0.3065
+        },
         {
           "provider": "MiniMax",
           "modelId": "minimax-m3.1-flash",
@@ -2919,6 +3119,65 @@
           "basis": "release_date_upper_bound",
           "evidenceUrl": "https://www.minimax.io/blog/minimax-m31f",
           "fit": 0.3046
+        },
+        {
+          "provider": "DeepSeek",
+          "modelId": "deepseek-v4.1-flash-1017",
+          "cutoff": "<2026-10-18",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://api-docs.deepseek.com/updates/",
+          "fit": 0.3037
+        },
+        {
+          "provider": "TypeSafe",
+          "modelId": "jev-1.14.0",
+          "cutoff": "<2026-10-15",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://typesafe.ai/blog/jev-1-14",
+          "fit": 0.3028
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-argon",
+          "cutoff": "<2026-10-14",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/",
+          "fit": 0.3018
+        }
+      ]
+    },
+    "result_111": {
+      "type": "result",
+      "id": "result_111",
+      "range": {
+        "from": "2026-11-22",
+        "through": null
+      },
+      "candidateCount": 3,
+      "candidates": [
+        {
+          "provider": "MiniMax",
+          "modelId": "minimax-m4",
+          "cutoff": "<2026-12-05",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://www.minimax.io/blog/m4",
+          "fit": 0.3056
+        },
+        {
+          "provider": "Google",
+          "modelId": "gemini-4-neon",
+          "cutoff": "<2026-11-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "fit": 0.3009
+        },
+        {
+          "provider": "Zhipu",
+          "modelId": "glm-5.4",
+          "cutoff": "<2026-11-24",
+          "basis": "release_date_upper_bound",
+          "evidenceUrl": "https://z.ai/blog/glm-5.4",
+          "fit": 0.3009
         }
       ]
     }

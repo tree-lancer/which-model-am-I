@@ -595,6 +595,13 @@
     "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models"
   },
   {
+    "provider": "Alibaba",
+    "modelId": "qwen4-max",
+    "cutoff": "<2026-11-17",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://help.aliyun.com/en/model-studio/newly-released-models"
+  },
+  {
     "provider": "Anthropic",
     "modelId": "claude-3-5-haiku-20241022",
     "cutoff": ">2024-06-30&<2024-08-01",
@@ -659,6 +666,13 @@
   },
   {
     "provider": "Anthropic",
+    "modelId": "claude-fable-5-2",
+    "cutoff": ">2026-05-31&<2026-07-01",
+    "basis": "official_reliable_knowledge_cutoff",
+    "evidenceUrl": "https://platform.claude.com/docs/en/models/overview"
+  },
+  {
+    "provider": "Anthropic",
     "modelId": "claude-haiku-4-5-20251001",
     "cutoff": ">2025-01-31&<2025-03-01",
     "basis": "official_reliable_knowledge_cutoff",
@@ -670,6 +684,13 @@
     "cutoff": ">2026-05-31&<2026-07-01",
     "basis": "official_reliable_knowledge_cutoff",
     "evidenceUrl": "https://platform.claude.com/docs/en/models/haiku-5-5/overview"
+  },
+  {
+    "provider": "Anthropic",
+    "modelId": "claude-mythos-5-2",
+    "cutoff": ">2026-05-31&<2026-07-01",
+    "basis": "official_reliable_knowledge_cutoff",
+    "evidenceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
   },
   {
     "provider": "Anthropic",
@@ -889,6 +910,13 @@
     "evidenceUrl": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/"
   },
   {
+    "provider": "DeepSeek",
+    "modelId": "deepseek-v4.1-flash-1017",
+    "cutoff": "<2026-10-18",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://api-docs.deepseek.com/updates/"
+  },
+  {
     "provider": "Google",
     "modelId": "gemini-1.5-flash",
     "cutoff": "<2024-05-15",
@@ -1001,6 +1029,34 @@
     "evidenceUrl": "https://ai.google.dev/gemini-api/docs/gemini-3"
   },
   {
+    "provider": "Google",
+    "modelId": "gemini-4-argon",
+    "cutoff": "<2026-10-14",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/"
+  },
+  {
+    "provider": "Google",
+    "modelId": "gemini-4-carbon",
+    "cutoff": "<2026-11-11",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+  },
+  {
+    "provider": "Google",
+    "modelId": "gemini-4-hydrogen",
+    "cutoff": "<2026-11-13",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+  },
+  {
+    "provider": "Google",
+    "modelId": "gemini-4-neon",
+    "cutoff": "<2026-11-24",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  {
     "provider": "MiniMax",
     "modelId": "minimax-m2",
     "cutoff": "<2025-10-28",
@@ -1041,6 +1097,13 @@
     "cutoff": "<2026-10-20",
     "basis": "release_date_upper_bound",
     "evidenceUrl": "https://www.minimax.io/blog/minimax-m31f"
+  },
+  {
+    "provider": "MiniMax",
+    "modelId": "minimax-m4",
+    "cutoff": "<2026-12-05",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://www.minimax.io/blog/m4"
   },
   {
     "provider": "Moonshot",
@@ -1090,6 +1153,20 @@
     "cutoff": "<2026-08-20",
     "basis": "release_date_upper_bound",
     "evidenceUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+  },
+  {
+    "provider": "Moonshot",
+    "modelId": "kimi-k3.1-pro",
+    "cutoff": "<2026-10-24",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro"
+  },
+  {
+    "provider": "Moonshot",
+    "modelId": "kimi-k3.1-pro-highspeed",
+    "cutoff": "<2026-10-24",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://www.kimi.com/en/blog/kimi-k3-1-pro"
   },
   {
     "provider": "OpenAI",
@@ -1422,6 +1499,27 @@
   },
   {
     "provider": "OpenAI",
+    "modelId": "gpt-6.1-terra",
+    "cutoff": "=2026-06-01",
+    "basis": "official_knowledge_cutoff",
+    "evidenceUrl": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+  },
+  {
+    "provider": "OpenAI",
+    "modelId": "gpt-6.2-astra",
+    "cutoff": "=2026-05-18",
+    "basis": "official_knowledge_cutoff",
+    "evidenceUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+  },
+  {
+    "provider": "OpenAI",
+    "modelId": "gpt-6.2-sol",
+    "cutoff": "=2026-06-01",
+    "basis": "official_knowledge_cutoff",
+    "evidenceUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+  },
+  {
+    "provider": "OpenAI",
     "modelId": "gpt-audio",
     "cutoff": "=2023-10-01",
     "basis": "official_knowledge_cutoff",
@@ -1552,6 +1650,13 @@
     "cutoff": "<2026-09-16",
     "basis": "release_date_upper_bound",
     "evidenceUrl": "https://typesafe.ai/blog/introducing-system-one-models-and-jev"
+  },
+  {
+    "provider": "TypeSafe",
+    "modelId": "jev-1.14.0",
+    "cutoff": "<2026-10-15",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://typesafe.ai/blog/jev-1-14"
   },
   {
     "provider": "Xiaomi",
@@ -1692,5 +1797,12 @@
     "cutoff": "<2026-08-27",
     "basis": "release_date_upper_bound",
     "evidenceUrl": "https://z.ai/blog/glm-5.3-flash"
+  },
+  {
+    "provider": "Zhipu",
+    "modelId": "glm-5.4",
+    "cutoff": "<2026-11-24",
+    "basis": "release_date_upper_bound",
+    "evidenceUrl": "https://z.ai/blog/glm-5.4"
   }
 ]

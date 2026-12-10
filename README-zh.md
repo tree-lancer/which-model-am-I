@@ -1,6 +1,6 @@
 # Which Model Am I?
 
-[![许可证：MIT](https://img.shields.io/badge/License-MIT-2d6a4f.svg)](LICENSE) [![技能：compile-questionnaire](https://img.shields.io/badge/Skills-compile--questionnaire-6f42c1.svg)](skills/compile-questionnaire/SKILL.md) [![问卷：v1.3.0](https://img.shields.io/badge/Questionnaire-v1.3.0-0969da.svg)](data/questionnaires/1.3.0/questionnaire.json) [![English](https://img.shields.io/badge/README-English-d73a49.svg)](README.md)
+[![许可证：MIT](https://img.shields.io/badge/License-MIT-2d6a4f.svg)](LICENSE) [![技能：compile-questionnaire](https://img.shields.io/badge/Skills-compile--questionnaire-6f42c1.svg)](skills/compile-questionnaire/SKILL.md) [![问卷：v1.4.0](https://img.shields.io/badge/Questionnaire-v1.4.0-0969da.svg)](data/questionnaires/1.4.0/questionnaire.json) [![English](https://img.shields.io/badge/README-English-d73a49.svg)](README.md)
 
 使用中转站的，从 github 上检索来的、反代来的, 甚至官方提供的 API Key, 都不可避免地遇到降智、路由到落后模型的问题。不要发现它，直到它把你的工作搞砸。
 
